@@ -1,0 +1,4 @@
+airport,station_id,timezone,station_name_reference
+JFK,USW00094789,America/New_York,New York JFK
+ORD,USW00094846,America/Chicago,Chicago O’Hare
+ATL,USW00013874,America/New_York,Atlanta Hartsfield-Jackson

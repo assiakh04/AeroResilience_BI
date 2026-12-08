@@ -1,0 +1,22 @@
+
+# Donnees volumineuses
+data/raw/
+data/processed/**/*.parquet
+data/processed/**/*.csv
+*.duckdb
+*.db
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+
+# Configuration et secrets
+.env
+.env.*
+.vscode/
+
+# macOS
+.DS_Store
