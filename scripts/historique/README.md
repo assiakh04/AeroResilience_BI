@@ -1,0 +1,3 @@
+# Scripts historiques — ne pas exécuter en bloc
+
+Ces scripts ont été conservés pour la traçabilité. 02 et 03 contiennent des créations de tables qui se recouvrent ; 03 a servi à compléter la création initiale. 06 contient un chemin absolu propre à Windows et à l'ordinateur de l'auteur. Le DDL initial des dimensions n'est pas fourni dans cette archive de documentation. Pour démarrer, utiliser la sauvegarde PostgreSQL testée, et non rejouer ces scripts sur la base restaurée. Pour archiver le schéma final, exporter le DDL depuis la base d'origine avec pg_dump --schema-only (référence finale, pas entrée du script 09).
